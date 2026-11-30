@@ -11,6 +11,7 @@ public class Player : MonoBehaviour
     [Header("Attack")]
     [SerializeField] private Transform _firePoint;
     [SerializeField] private float _attackInterval = 1f;
+    [SerializeField] private ProjectileType _currentProjectile = ProjectileType.Bullet;
 
     [Header("Target")]
     [SerializeField] private LayerMask _targetLayer;
@@ -106,9 +107,7 @@ public class Player : MonoBehaviour
 
         Vector2 direction = ((Vector2)_target.position - (Vector2)_firePoint.position).normalized;
 
-        /*
-        오브젝트 풀링
-        */
+        ProjectilePoolManager.Instance.Spawn(_currentProjectile, _firePoint.position, direction);
     }
 
     private void OnDrawGizmosSelected()

@@ -20,6 +20,8 @@ public class ProjectilePool : MonoBehaviour
             _poolSize,
             _maxPoolSize
         );
+
+        Prewarm();
     }
 
     private Projectile CreateProjectile()
@@ -29,31 +31,44 @@ public class ProjectilePool : MonoBehaviour
 
     private void GetProjectile(Projectile projectile)
     {
-
+        projectile.gameObject.SetActive(true);
     }
 
     private void ReleaseProjectile(Projectile projectile)
     {
-
+        projectile.gameObject.SetActive(false);
     }
 
     private void DestroyProjectile(Projectile projectile)
     {
-
+        Destroy(projectile.gameObject);
     }
 
-    private void ExpandPool()
+    private void Prewarm()
     {
+        Projectile[] projectiles = new Projectile[_poolSize];
 
+        for (int i = 0; i < _poolSize; i++)
+        {
+            projectiles[i] = _pool.Get();
+        }
+
+        for (int i = 0; i < _poolSize; i++)
+        {
+            _pool.Release(projectiles[i]);
+        }
     }
 
     public void Spawn(Vector2 position, Vector2 direction)
     {
+        Projectile projectile = _pool.Get();
 
+        projectile.transform.position = position;
+        projectile.Initialize(direction, this);
     }
 
     public void Release(Projectile projectile)
     {
-
+        _pool.Release(projectile);
     }
 }
