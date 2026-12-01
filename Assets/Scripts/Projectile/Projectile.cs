@@ -4,7 +4,7 @@ using UnityEngine;
 public class Projectile : MonoBehaviour
 {
     [SerializeField] protected float _speed = 8f;
-    [SerializeField] protected float _damage = 1f;
+    [SerializeField] protected float _damage = 25f;
     [SerializeField] protected float _lifeTime = 3f;
 
     protected Rigidbody2D _rb;

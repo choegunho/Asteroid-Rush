@@ -1,4 +1,3 @@
-using NUnit.Framework.Constraints;
 using UnityEngine;
 using UnityEngine.Pool;
 
@@ -27,7 +26,9 @@ public class AsteroidPool : MonoBehaviour
 
     private Asteroid CreateAsteroid()
     {
-        return Instantiate(_prefab, transform);
+        Asteroid asteroid = Instantiate(_prefab, transform);
+
+        return asteroid;
     }
 
     private void GetAsteroid(Asteroid asteroid)
@@ -60,12 +61,12 @@ public class AsteroidPool : MonoBehaviour
         }
     }
 
-    public void Spawn(Vector2 position, int maxHealth)
+    public void Spawn(Vector2 position, float maxHealth)
     {
         Asteroid asteroid = _pool.Get();
 
         asteroid.transform.position = position;
-        asteroid.Initialize(maxHealth);
+        asteroid.Initialize(maxHealth, this);
     }
 
     public void Release(Asteroid asteroid)
