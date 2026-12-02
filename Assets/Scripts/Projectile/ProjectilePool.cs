@@ -59,12 +59,12 @@ public class ProjectilePool : MonoBehaviour
         }
     }
 
-    public void Spawn(Vector2 position, Vector2 direction)
+    public void Spawn(Vector2 position, Vector2 direction, float attackPower)
     {
         Projectile projectile = _pool.Get();
 
         projectile.transform.position = position;
-        projectile.Initialize(direction, this);
+        projectile.Initialize(direction, this, attackPower);
     }
 
     public void Release(Projectile projectile)

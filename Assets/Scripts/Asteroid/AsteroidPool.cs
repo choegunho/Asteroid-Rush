@@ -61,12 +61,12 @@ public class AsteroidPool : MonoBehaviour
         }
     }
 
-    public void Spawn(Vector2 position, float maxHealth)
+    public void Spawn(Vector2 position, float gold, float maxHealth)
     {
         Asteroid asteroid = _pool.Get();
 
         asteroid.transform.position = position;
-        asteroid.Initialize(maxHealth, this);
+        asteroid.Initialize(maxHealth, gold, this);
     }
 
     public void Release(Asteroid asteroid)

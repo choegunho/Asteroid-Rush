@@ -41,7 +41,7 @@ public class ProjectilePoolManager : MonoBehaviour
         }
     }
 
-    public void Spawn(ProjectileType type, Vector2 position, Vector2 direction)
+    public void Spawn(ProjectileType type, Vector2 position, Vector2 direction, float attackPower)
     {
         if (!_poolDictionary.TryGetValue(type, out ProjectilePool pool))
         {
@@ -49,6 +49,6 @@ public class ProjectilePoolManager : MonoBehaviour
             return;
         }
 
-        pool.Spawn(position, direction);
+        pool.Spawn(position, direction, attackPower);
     }
 }

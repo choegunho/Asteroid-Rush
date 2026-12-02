@@ -1,5 +1,6 @@
 using UnityEngine;
 using System.Collections.Generic;
+using UnityEditor.SceneManagement;
 
 public class SpawnManager : MonoBehaviour
 {
@@ -9,14 +10,14 @@ public class SpawnManager : MonoBehaviour
     [SerializeField] private Transform _spawnCenter;
     [SerializeField] private LayerMask _asteroidLayer;
     [SerializeField] private float _minDistance = 2f;
-    [SerializeField] private float _baseHealth = 100f;
-    [SerializeField] private int _spawnCount = 50;
+    [SerializeField] private float _baseHealth = 25f;
+    [SerializeField] private int _baseSpawnCount = 30;
     [SerializeField] private AsteroidPool _pool;
     private int _maxAttempts = 30;
-    private float _healthIncreaseRate = 0.2f;
+    private float _healthIncreaseRate = 1.04f;
 
-    private float _money;
-    private float _moneyIncreaseRate = 0.2f;
+    private float _gold;
+    private float _goldIncreaseRate = 1.02f;
 
     private void Awake()
     {
@@ -27,7 +28,6 @@ public class SpawnManager : MonoBehaviour
         }
 
         Instance = this;
-        Debug.Log("SpawnManager Awake");
     }
 
     private Vector2 GetRandomSpawnPosition(List<Vector2> reservedPositions)
@@ -65,18 +65,24 @@ public class SpawnManager : MonoBehaviour
         return Vector2.positiveInfinity;
     }
 
-    public float ChangeStage(int stage)
+    public float HealthIncrease(int stage)
     {
-        return _baseHealth * Mathf.Pow(1f + _healthIncreaseRate, stage - 1);
+        return _baseHealth * Mathf.Pow(_healthIncreaseRate, stage - 1);
+    }
+
+    public float GoldIncrease(int stage)
+    {
+        return Random.Range(12, 18) * Mathf.Pow(_goldIncreaseRate, stage - 1);
     }
 
     public void Spawn()
     {
         List<Vector2> reservedPositions = new List<Vector2>();
 
-        float maxHealth = ChangeStage(GameManager.Instance.Stage);
+        float maxHealth = HealthIncrease(GameManager.Instance.Stage);
+
         Vector2 position;
-        for (int i = 0; i < _spawnCount; i++)
+        for (int i = 0; i < _baseSpawnCount; i++)
         {
             position = GetRandomSpawnPosition(reservedPositions);
 
@@ -85,9 +91,17 @@ public class SpawnManager : MonoBehaviour
 
             reservedPositions.Add(position);
 
-            _pool.Spawn(position, maxHealth);
+            float gold = GoldIncrease(GameManager.Instance.Stage);
+
+            _pool.Spawn(position, gold, maxHealth);
 
             Physics2D.SyncTransforms();
         }
+    }
+
+    private void OnDrawGizmosSelected()
+    {
+        Gizmos.color = Color.yellow;
+        Gizmos.DrawWireSphere(transform.position, _spawnRadius);
     }
 }

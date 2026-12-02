@@ -27,8 +27,12 @@ public class GameManager : MonoBehaviour
 
     private void Start()
     {
+        Initialize();
+    }
+
+    private void Initialize()
+    {
         _stage = 1;
-        SpawnManager.Instance.ChangeStage(_stage);
         SpawnManager.Instance.Spawn();
     }
 }

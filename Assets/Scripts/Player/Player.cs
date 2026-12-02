@@ -11,11 +11,13 @@ public class Player : MonoBehaviour
 
     [Header("Attack")]
     [SerializeField] private Transform _firePoint;
-    [SerializeField] private float _attackInterval = 1f;
     [SerializeField] private ProjectileType _currentProjectile = ProjectileType.Bullet;
 
     [Header("Target")]
     [SerializeField] private LayerMask _targetLayer;
+
+    private PlayerStat _stat;
+    private PlayerGoods _goods;
 
     private Rigidbody2D _rb;
     private Transform _attackTarget;
@@ -25,6 +27,8 @@ public class Player : MonoBehaviour
     private void Awake()
     {
         _rb = GetComponent<Rigidbody2D>();
+        _stat = GetComponent<PlayerStat>();
+        _goods = GetComponent<PlayerGoods>();
     }
 
     private void Update()
@@ -120,15 +124,18 @@ public class Player : MonoBehaviour
 
         if (distance > _attackRange) return;
 
+        float attackSpeed = Mathf.Max(_stat.AttackSpeed, 0.1f);
+        float attackinterval = 1f / attackSpeed;
+
         _attackTimer += Time.deltaTime;
 
-        if (_attackTimer < _attackInterval) return;
+        if (_attackTimer < attackinterval) return;
 
-        _attackTimer = 0f;
+        _attackTimer -= attackinterval;
 
         Vector2 direction = ((Vector2)_attackTarget.position - (Vector2)_firePoint.position).normalized;
 
-        ProjectilePoolManager.Instance.Spawn(_currentProjectile, _firePoint.position, direction);
+        ProjectilePoolManager.Instance.Spawn(_currentProjectile, _firePoint.position, direction, _stat.AttackPower);
     }
 
     private void OnDrawGizmosSelected()

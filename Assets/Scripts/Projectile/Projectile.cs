@@ -4,8 +4,10 @@ using UnityEngine;
 public class Projectile : MonoBehaviour
 {
     [SerializeField] protected float _speed = 8f;
-    [SerializeField] protected float _damage = 25f;
+    [SerializeField] protected float _baseDamage = 10f;
     [SerializeField] protected float _lifeTime = 3f;
+
+    private float _damage;
 
     protected Rigidbody2D _rb;
     protected Vector2 _direction;
@@ -19,12 +21,13 @@ public class Projectile : MonoBehaviour
         _rb = GetComponent<Rigidbody2D>();
     }
 
-    public void Initialize(Vector2 direction, ProjectilePool pool)
+    public void Initialize(Vector2 direction, ProjectilePool pool, float attackPower)
     {
         _pool = pool;
         _direction = direction.normalized;
         _lifeTimer = _lifeTime;
         _isActive = true;
+        _damage = _baseDamage + attackPower;
 
         _rb.position = transform.position;
         _rb.linearVelocity = Vector2.zero;
