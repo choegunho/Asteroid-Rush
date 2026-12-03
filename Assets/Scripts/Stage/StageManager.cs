@@ -1,0 +1,46 @@
+using System;
+using System.Collections;
+using Unity.VisualScripting;
+using UnityEngine;
+
+public class StageManager : MonoBehaviour
+{
+    [SerializeField] private SpawnManager _spawn;
+    public int CurrentStage { get; private set; } = 1;
+
+    public event Action OnStageEnd;
+    public event Action<int> OnStageStart;
+
+    void OnEnable() => _spawn.OnAllCleared += HandleCleared;
+    void OnDisable() => _spawn.OnAllCleared -= HandleCleared;
+
+    public void HandleCleared()
+    {
+        StartCoroutine(NextStageRoutine());
+    }
+
+    IEnumerator NextStageRoutine()
+    {
+        yield return new WaitForSeconds(1f);
+        NextStage();
+    }
+
+    public void StartFirstStage()
+    {
+        OnStageStart?.Invoke(CurrentStage);
+        UpdateUI();
+    }
+
+    public void NextStage()
+    {
+        OnStageEnd?.Invoke();
+        CurrentStage++;
+        OnStageStart?.Invoke(CurrentStage);
+        UpdateUI();
+    }
+
+    private void UpdateUI()
+    {
+        UIManager.Instance.UpdateStageUI(CurrentStage);
+    }
+}

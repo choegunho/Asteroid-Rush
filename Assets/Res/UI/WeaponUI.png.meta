@@ -1,0 +1,1131 @@
+fileFormatVersion: 2
+guid: 00151c689593ed54a829e903abd0c54f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1201781469886174915
+    second: WeaponUI_0
+  - first:
+      213: 5078044370155116776
+    second: WeaponUI_1
+  - first:
+      213: -7905450923409390786
+    second: WeaponUI_2
+  - first:
+      213: 7876722415442848751
+    second: WeaponUI_3
+  - first:
+      213: 3525681342201372738
+    second: WeaponUI_4
+  - first:
+      213: 5397309336251975985
+    second: WeaponUI_5
+  - first:
+      213: -1104998738882627415
+    second: WeaponUI_6
+  - first:
+      213: 6343528850096420921
+    second: WeaponUI_7
+  - first:
+      213: -4353666827862592859
+    second: WeaponUI_8
+  - first:
+      213: 2076972755943637556
+    second: WeaponUI_9
+  - first:
+      213: 4943202673544277475
+    second: WeaponUI_10
+  - first:
+      213: -5428110156632507908
+    second: WeaponUI_11
+  - first:
+      213: 4357036160064118417
+    second: WeaponUI_12
+  - first:
+      213: -1791644410063087870
+    second: WeaponUI_13
+  - first:
+      213: 6763124819713348665
+    second: WeaponUI_14
+  - first:
+      213: -6237918819829497205
+    second: WeaponUI_15
+  - first:
+      213: 2092712480424358925
+    second: WeaponUI_16
+  - first:
+      213: 1042245053286467786
+    second: WeaponUI_17
+  - first:
+      213: 2749975284938357403
+    second: WeaponUI_18
+  - first:
+      213: 6561894709883073546
+    second: WeaponUI_19
+  - first:
+      213: 4298321002136687068
+    second: WeaponUI_20
+  - first:
+      213: 8628904704544423752
+    second: WeaponUI_21
+  - first:
+      213: 51877033005449554
+    second: WeaponUI_22
+  - first:
+      213: -4633819844380998089
+    second: WeaponUI_23
+  - first:
+      213: -3894565935971316592
+    second: WeaponUI_24
+  - first:
+      213: 7048928126449685737
+    second: WeaponUI_25
+  - first:
+      213: -7594048697255639695
+    second: WeaponUI_26
+  - first:
+      213: 5579144479164033125
+    second: WeaponUI_27
+  - first:
+      213: 9135076359821902065
+    second: WeaponUI_28
+  - first:
+      213: -5587630956021105233
+    second: WeaponUI_29
+  - first:
+      213: -7669924985917013497
+    second: WeaponUI_30
+  - first:
+      213: -9053841817315427636
+    second: WeaponUI_31
+  - first:
+      213: 3551338027931694330
+    second: WeaponUI_32
+  - first:
+      213: 6696880791094077099
+    second: WeaponUI_33
+  - first:
+      213: -3952379872380511356
+    second: WeaponUI_34
+  - first:
+      213: -5841022891263825203
+    second: WeaponUI_35
+  - first:
+      213: -878584125070246873
+    second: WeaponUI_36
+  - first:
+      213: 4905008445204933911
+    second: WeaponUI_37
+  - first:
+      213: -8963499892850119033
+    second: WeaponUI_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WeaponUI_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 21
+        width: 1517
+        height: 907
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d39a9c5de1a625fe0800000000000000
+      internalID: -1201781469886174915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponUI_1
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 875
+        width: 55
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e894c43376d87640800000000000000
+      internalID: 5078044370155116776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponUI_2
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 896
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3346e025423a4290800000000000000
+      internalID: -7905450923409390786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponUI_3
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 879
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: febe3dedd4dbf4d60800000000000000
+      internalID: 7876722415442848751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponUI_4
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 863
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 240a229308cbde030800000000000000
+      internalID: 3525681342201372738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponUI_5
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 879
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 139c232ce3817ea40800000000000000
+      internalID: 5397309336251975985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponUI_6
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 879
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a875a360814aa0f0800000000000000
+      internalID: -1104998738882627415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponUI_7
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 879
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 938707431edb80850800000000000000
+      internalID: 6343528850096420921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponUI_8
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 847
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a239d6361ba493c0800000000000000
+      internalID: -4353666827862592859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponUI_9
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 856
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4324f2e97b3e2dc10800000000000000
+      internalID: 2076972755943637556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponUI_10
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 839
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ed2e5134a8c99440800000000000000
+      internalID: 4943202673544277475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponUI_11
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 839
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf9ba38629a7ba4b0800000000000000
+      internalID: -5428110156632507908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponUI_12
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 835
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19e57229d4d477c30800000000000000
+      internalID: 4357036160064118417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponUI_13
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 782
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 207106ec6ecc227e0800000000000000
+      internalID: -1791644410063087870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponUI_14
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 777
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93454a2e0327bdd50800000000000000
+      internalID: 6763124819713348665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponUI_15
+      rect:
+        serializedVersion: 2
+        x: 1394
+        y: 785
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b82c65e12e57e69a0800000000000000
+      internalID: -6237918819829497205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponUI_16
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 542
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0478bcc9eeca0d10800000000000000
+      internalID: 2092712480424358925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponUI_17
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 547
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac84c0a9a5cc67e00800000000000000
+      internalID: 1042245053286467786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponUI_18
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 525
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9abadf93ffd92620800000000000000
+      internalID: 2749975284938357403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponUI_19
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 325
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a047814e878801b50800000000000000
+      internalID: 6561894709883073546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponUI_20
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 302
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd155fe8d24b6ab30800000000000000
+      internalID: 4298321002136687068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponUI_21
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 224
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84f31136c1700c770800000000000000
+      internalID: 8628904704544423752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponUI_22
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 223
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2518a4cf2ed48b000800000000000000
+      internalID: 51877033005449554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponUI_23
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 229
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 736c38e076d51bfb0800000000000000
+      internalID: -4633819844380998089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponUI_24
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 213
+        width: 23
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09cc7106ae8b3f9c0800000000000000
+      internalID: -3894565935971316592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponUI_25
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 225
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e41b40c8c2d2d160800000000000000
+      internalID: 7048928126449685737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponUI_26
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 228
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1754f01e1f48c9690800000000000000
+      internalID: -7594048697255639695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponUI_27
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 205
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 568672f185a1d6d40800000000000000
+      internalID: 5579144479164033125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponUI_28
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 199
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f0c04fac8f46ce70800000000000000
+      internalID: 9135076359821902065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponUI_29
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 209
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fadb262004fb472b0800000000000000
+      internalID: -5587630956021105233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponUI_30
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 195
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7020680ccd3fe8590800000000000000
+      internalID: -7669924985917013497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponUI_31
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 199
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cca365226da4a5280800000000000000
+      internalID: -9053841817315427636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponUI_32
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 189
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af47430ee13e84130800000000000000
+      internalID: 3551338027931694330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponUI_33
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 191
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba6ac40199910fc50800000000000000
+      internalID: 6696880791094077099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponUI_34
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 176
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48b1b5952735629c0800000000000000
+      internalID: -3952379872380511356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponUI_35
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 167
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dca6b41a0a480fea0800000000000000
+      internalID: -5841022891263825203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponUI_36
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 97
+        width: 29
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72cf3e7a464aec3f0800000000000000
+      internalID: -878584125070246873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponUI_37
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 111
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71d2bbc6137121440800000000000000
+      internalID: 4905008445204933911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WeaponUI_38
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 111
+        width: 11
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78eaa6e86504b9380800000000000000
+      internalID: -8963499892850119033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      WeaponUI_0: -1201781469886174915
+      WeaponUI_1: 5078044370155116776
+      WeaponUI_10: 4943202673544277475
+      WeaponUI_11: -5428110156632507908
+      WeaponUI_12: 4357036160064118417
+      WeaponUI_13: -1791644410063087870
+      WeaponUI_14: 6763124819713348665
+      WeaponUI_15: -6237918819829497205
+      WeaponUI_16: 2092712480424358925
+      WeaponUI_17: 1042245053286467786
+      WeaponUI_18: 2749975284938357403
+      WeaponUI_19: 6561894709883073546
+      WeaponUI_2: -7905450923409390786
+      WeaponUI_20: 4298321002136687068
+      WeaponUI_21: 8628904704544423752
+      WeaponUI_22: 51877033005449554
+      WeaponUI_23: -4633819844380998089
+      WeaponUI_24: -3894565935971316592
+      WeaponUI_25: 7048928126449685737
+      WeaponUI_26: -7594048697255639695
+      WeaponUI_27: 5579144479164033125
+      WeaponUI_28: 9135076359821902065
+      WeaponUI_29: -5587630956021105233
+      WeaponUI_3: 7876722415442848751
+      WeaponUI_30: -7669924985917013497
+      WeaponUI_31: -9053841817315427636
+      WeaponUI_32: 3551338027931694330
+      WeaponUI_33: 6696880791094077099
+      WeaponUI_34: -3952379872380511356
+      WeaponUI_35: -5841022891263825203
+      WeaponUI_36: -878584125070246873
+      WeaponUI_37: 4905008445204933911
+      WeaponUI_38: -8963499892850119033
+      WeaponUI_4: 3525681342201372738
+      WeaponUI_5: 5397309336251975985
+      WeaponUI_6: -1104998738882627415
+      WeaponUI_7: 6343528850096420921
+      WeaponUI_8: -4353666827862592859
+      WeaponUI_9: 2076972755943637556
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,6 +1,6 @@
 using UnityEngine;
 using System.Collections.Generic;
-using UnityEditor.SceneManagement;
+using System;
 
 public class SpawnManager : MonoBehaviour
 {
@@ -10,14 +10,24 @@ public class SpawnManager : MonoBehaviour
     [SerializeField] private Transform _spawnCenter;
     [SerializeField] private LayerMask _asteroidLayer;
     [SerializeField] private float _minDistance = 2f;
-    [SerializeField] private float _baseHealth = 25f;
-    [SerializeField] private int _baseSpawnCount = 30;
     [SerializeField] private AsteroidPool _pool;
+    [SerializeField] private StageManager _stage;
+    [SerializeField] private StageBalance _balance;
+    private int _alive;
     private int _maxAttempts = 30;
-    private float _healthIncreaseRate = 1.04f;
 
-    private float _gold;
-    private float _goldIncreaseRate = 1.02f;
+    public event Action OnAllCleared;
+
+    void OnEnable()
+    {
+        _stage.OnStageStart += Spawn;
+        Asteroid.OnAsteroidExplode += HandleAsteroidExplode;
+    }
+    void OnDisable()
+    {
+        _stage.OnStageStart -= Spawn;
+        Asteroid.OnAsteroidExplode -= HandleAsteroidExplode;
+    }
 
     private void Awake()
     {
@@ -30,13 +40,20 @@ public class SpawnManager : MonoBehaviour
         Instance = this;
     }
 
+    public void HandleAsteroidExplode(int gold)
+    {
+        if (_alive <= 0) return;
+        _alive--;
+        if (_alive == 0) OnAllCleared?.Invoke();
+    }
+
     private Vector2 GetRandomSpawnPosition(List<Vector2> reservedPositions)
     {
         for (int i = 0; i < _maxAttempts; i++)
         {
             Vector2 position =
                 (Vector2)_spawnCenter.position +
-                Random.insideUnitCircle * _spawnRadius;
+                UnityEngine.Random.insideUnitCircle * _spawnRadius;
 
             bool isClose = false;
 
@@ -64,25 +81,17 @@ public class SpawnManager : MonoBehaviour
 
         return Vector2.positiveInfinity;
     }
-
-    public float HealthIncrease(int stage)
+    public void Spawn(int stage)
     {
-        return _baseHealth * Mathf.Pow(_healthIncreaseRate, stage - 1);
-    }
-
-    public float GoldIncrease(int stage)
-    {
-        return Random.Range(12, 18) * Mathf.Pow(_goldIncreaseRate, stage - 1);
-    }
-
-    public void Spawn()
-    {
+        _alive = 0;
         List<Vector2> reservedPositions = new List<Vector2>();
 
-        float maxHealth = HealthIncrease(GameManager.Instance.Stage);
+        int count = _balance.GetCount(stage);
+        float maxHealth = _balance.GetHp(stage);
 
         Vector2 position;
-        for (int i = 0; i < _baseSpawnCount; i++)
+
+        for (int i = 0; i < count; i++)
         {
             position = GetRandomSpawnPosition(reservedPositions);
 
@@ -91,9 +100,9 @@ public class SpawnManager : MonoBehaviour
 
             reservedPositions.Add(position);
 
-            float gold = GoldIncrease(GameManager.Instance.Stage);
-
+            int gold = _balance.GetGold(stage);
             _pool.Spawn(position, gold, maxHealth);
+            _alive++;
 
             Physics2D.SyncTransforms();
         }

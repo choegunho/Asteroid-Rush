@@ -3,9 +3,10 @@ using UnityEngine;
 
 public class PlayerGoods : MonoBehaviour
 {
+    [SerializeField] private GoldChangeUIPool _pool;
     private PlayerStat _stat;
-    private float _rebirthGoods;
-    public float Gold { get; private set; }
+    private int _rebirthGoods;
+    public int Gold { get; private set; }
 
     public event Action<float> OnGoldChanged;
 
@@ -30,38 +31,47 @@ public class PlayerGoods : MonoBehaviour
         UIManager.Instance.UpdateGoldUI(Gold);
     }
 
-    void HandleAsteroidExploded(float gold)
+    void HandleAsteroidExploded(int gold)
     {
-        float gainedGold = Mathf.RoundToInt(gold * _stat.GoldGain);
+        int gainedGold = Mathf.RoundToInt(gold * _stat.GoldGain);
         AddGold(gainedGold);
     }
 
-    private void AddGold(float amount)
+    private void AddGold(int amount)
     {
         Gold += amount;
-        UIManager.Instance.UpdateGoldUI(Gold);
+        _pool.ShowGoldChange(amount);
+
+        UpdateGoldUI();
         OnGoldChanged?.Invoke(Gold);
     }
 
-    private void AddRebirthGoods(float amount)
+    private void AddRebirthGoods(int amount)
     {
         _rebirthGoods += amount;
     }
 
-    public bool TrySpend(float amount)
+    public bool TrySpend(int amount)
     {
         if (Gold < amount) return false;
         Gold -= amount;
+        _pool.ShowGoldChange(-amount);
+
         OnGoldChanged?.Invoke(Gold);
-        UIManager.Instance.UpdateGoldUI(Gold);
+        UpdateGoldUI();
         return true;
+    }
+
+    public void UpdateGoldUI()
+    {
+        UIManager.Instance.UpdateGoldUI(Gold);
     }
 
     public void Update()
     {
         if (Input.GetKeyDown(KeyCode.Space))
         {
-            Gold += 1000000f;
+            Gold += 1000000;
             UIManager.Instance.UpdateGoldUI(Gold);
             OnGoldChanged?.Invoke(Gold);
         }

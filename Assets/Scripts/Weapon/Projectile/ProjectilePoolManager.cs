@@ -5,8 +5,7 @@ using UnityEngine;
 public enum ProjectileType
 {
     Bullet,
-    Missile,
-    Plasma
+    Rocket,
 }
 public class ProjectilePoolManager : MonoBehaviour
 {
@@ -20,8 +19,11 @@ public class ProjectilePoolManager : MonoBehaviour
     }
 
     [SerializeField] private List<PoolEntry> _pools;
+    [SerializeField] private StageManager _stage;
 
     private Dictionary<ProjectileType, ProjectilePool> _poolDictionary;
+
+    void OnEnable() => _stage.OnStageEnd += ReturnAllToPool;
 
     private void Awake()
     {
@@ -41,7 +43,7 @@ public class ProjectilePoolManager : MonoBehaviour
         }
     }
 
-    public void Spawn(ProjectileType type, Vector2 position, Vector2 direction, float attackPower)
+    public void Spawn(ProjectileType type, Vector2 position, Vector2 direction, float damage)
     {
         if (!_poolDictionary.TryGetValue(type, out ProjectilePool pool))
         {
@@ -49,6 +51,11 @@ public class ProjectilePoolManager : MonoBehaviour
             return;
         }
 
-        pool.Spawn(position, direction, attackPower);
+        pool.Spawn(position, direction, damage);
+    }
+
+    public void ReturnAllToPool()
+    {
+
     }
 }

@@ -9,26 +9,26 @@ public class Player : MonoBehaviour
     [SerializeField] private float _rotationSpeed = 360f;
     [SerializeField] private float _minDistance = 1f;
 
-    [Header("Attack")]
-    [SerializeField] private Transform _firePoint;
-    [SerializeField] private ProjectileType _currentProjectile = ProjectileType.Bullet;
-
     [Header("Target")]
     [SerializeField] private LayerMask _targetLayer;
 
-    private PlayerStat _stat;
-    private PlayerGoods _goods;
+    [SerializeField] private StageManager _stage;
+    [SerializeField] private Transform _startPos;
 
     private Rigidbody2D _rb;
     private Transform _attackTarget;
     private Transform _moveTarget;
-    private float _attackTimer;
-
     private void Awake()
     {
         _rb = GetComponent<Rigidbody2D>();
-        _stat = GetComponent<PlayerStat>();
-        _goods = GetComponent<PlayerGoods>();
+    }
+
+    void OnEnable() => _stage.OnStageEnd += ResetPosition;
+    void OnDisable() => _stage.OnStageEnd -= ResetPosition;
+
+    private void ResetPosition()
+    {
+        transform.position = _startPos.position;
     }
 
     private void Update()
@@ -39,7 +39,25 @@ public class Player : MonoBehaviour
         {
             _attackTarget = _moveTarget;
         }
-        Attack();
+    }
+
+    public bool TryGetAttackTarget(out Transform target)
+    {
+        target = null;
+        if (_attackTarget == null) return false;
+
+        Asteroid asteroid = _attackTarget.GetComponent<Asteroid>();
+        if (asteroid == null || !asteroid.IsActive)
+        {
+            _attackTarget = null;
+            return false;
+        }
+
+        float distance = Vector2.Distance(transform.position, _attackTarget.position);
+        if (distance > _attackRange) return false;
+
+        target = _attackTarget;
+        return true;
     }
 
     private void FixedUpdate()
@@ -106,36 +124,6 @@ public class Player : MonoBehaviour
         Vector2 nextPosition = _rb.position + direction * _moveSpeed * Time.fixedDeltaTime;
 
         _rb.MovePosition(nextPosition);
-    }
-
-    private void Attack()
-    {
-        if (_attackTarget == null) return;
-
-        Asteroid asteroid = _attackTarget.GetComponent<Asteroid>();
-
-        if (!asteroid.IsActive)
-        {
-            _attackTarget = null;
-            return;
-        }
-
-        float distance = Vector2.Distance(transform.position, _attackTarget.position);
-
-        if (distance > _attackRange) return;
-
-        float attackSpeed = Mathf.Max(_stat.AttackSpeed, 0.1f);
-        float attackinterval = 1f / attackSpeed;
-
-        _attackTimer += Time.deltaTime;
-
-        if (_attackTimer < attackinterval) return;
-
-        _attackTimer -= attackinterval;
-
-        Vector2 direction = ((Vector2)_attackTarget.position - (Vector2)_firePoint.position).normalized;
-
-        ProjectilePoolManager.Instance.Spawn(_currentProjectile, _firePoint.position, direction, _stat.AttackPower);
     }
 
     private void OnDrawGizmosSelected()

@@ -10,19 +10,12 @@ public class Asteroid : MonoBehaviour
     private Animator _animator;
     private float _currentHealth;
     private float _maxHealth;
-    private float _gold;
-    public float Gold
-    {
-        get
-        {
-            return _gold;
-        }
-    }
+    public int Gold { get; private set; }
 
     private AsteroidPool _pool;
     private bool _isActive;
     public UnityEvent<float, float> OnDamaged;
-    public static event Action<float> OnAsteroidExplode;
+    public static event Action<int> OnAsteroidExplode;
 
     public bool IsActive
     {
@@ -38,19 +31,17 @@ public class Asteroid : MonoBehaviour
         _collider = GetComponent<CircleCollider2D>();
     }
 
-    public void Initialize(float maxHealth, float gold, AsteroidPool pool)
+    public void Initialize(float maxHealth, int gold, AsteroidPool pool)
     {
         _pool = pool;
         _maxHealth = maxHealth;
-        _gold = gold;
+        Gold = gold;
         _currentHealth = maxHealth;
         _isActive = true;
         _collider.enabled = true;
         _sprite.transform.rotation = Quaternion.Euler(0f, 0f, UnityEngine.Random.Range(0f, 360f));
         _healthBarUI.SetActive(true);
         _healthBarUI.GetComponent<RectTransform>().localScale = new Vector3(0f, 0f, 0f);
-
-        _animator.SetBool("Destroy", false);
     }
 
     public void GetDamage(float damage)
@@ -64,14 +55,14 @@ public class Asteroid : MonoBehaviour
             _isActive = false;
             _collider.enabled = false;
             _healthBarUI.SetActive(false);
-            OnAsteroidExplode.Invoke(_gold);
+            OnAsteroidExplode.Invoke(Gold);
             ReturnToPool();
         }
     }
 
     private void ReturnToPool()
     {
-        _animator.SetBool("Destroy", true);
+        _animator.SetTrigger("Explode");
     }
 
     public void OnExplodeAnimationEnd()

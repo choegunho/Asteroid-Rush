@@ -113,6 +113,7 @@ GameObject:
   - component: {fileID: 1060516312336973750}
   - component: {fileID: 1836475231908704481}
   - component: {fileID: 1420695260324480035}
+  - component: {fileID: 3667235860658671535}
   m_Layer: 3
   m_Name: Asteroid
   m_TagString: Asteroid
@@ -150,6 +151,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _sprite: {fileID: 6631386472869119610}
+  _defaultSprite: {fileID: 3020288206062114661, guid: 7b17a8230634c9c498414d8a8f4ab037, type: 3}
   _healthBarUI: {fileID: 674841625065948371}
   OnDamaged:
     m_PersistentCalls:
@@ -190,6 +192,28 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_Radius: 0.17
+--- !u!95 &3667235860658671535
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 885667766816020600}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 8c4ca9071cd79234c9c849a51d1ddb61, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &8562557312515405450
 GameObject:
   m_ObjectHideFlags: 0

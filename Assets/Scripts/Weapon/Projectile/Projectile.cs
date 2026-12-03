@@ -4,30 +4,29 @@ using UnityEngine;
 public class Projectile : MonoBehaviour
 {
     [SerializeField] protected float _speed = 8f;
-    [SerializeField] protected float _baseDamage = 10f;
     [SerializeField] protected float _lifeTime = 3f;
 
-    private float _damage;
+    protected float _damage;
 
     protected Rigidbody2D _rb;
     protected Vector2 _direction;
 
-    private ProjectilePool _pool;
-    private float _lifeTimer;
-    private bool _isActive;
+    protected ProjectilePool _pool;
+    protected float _lifeTimer;
+    protected bool _isActive;
 
-    private void Awake()
+    protected virtual void Awake()
     {
         _rb = GetComponent<Rigidbody2D>();
     }
 
-    public void Initialize(Vector2 direction, ProjectilePool pool, float attackPower)
+    public void Initialize(Vector2 direction, ProjectilePool pool, float damage)
     {
         _pool = pool;
         _direction = direction.normalized;
         _lifeTimer = _lifeTime;
         _isActive = true;
-        _damage = _baseDamage + attackPower;
+        _damage = damage;
 
         _rb.position = transform.position;
         _rb.linearVelocity = Vector2.zero;
@@ -70,7 +69,7 @@ public class Projectile : MonoBehaviour
         ReturnToPool();
     }
 
-    protected void ReturnToPool()
+    protected virtual void ReturnToPool()
     {
         if (!_isActive)
         {
