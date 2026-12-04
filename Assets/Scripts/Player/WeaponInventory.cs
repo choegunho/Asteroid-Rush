@@ -33,6 +33,17 @@ public class WeaponInventory : MonoBehaviour
         return false;
     }
 
+    public bool HasAnyWeapon()
+    {
+        foreach (var weapon in _slots)
+        {
+            if (weapon != null)
+                return true;
+        }
+
+        return false;
+    }
+
     private int EquippedCount()
     {
         int count = 0;

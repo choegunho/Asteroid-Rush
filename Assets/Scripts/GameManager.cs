@@ -23,7 +23,9 @@ public class GameManager : MonoBehaviour
 
     private void Start()
     {
-        if (!_save.Load())
+        bool isLoaded = _save.Load();
+
+        if (!isLoaded || !_weapons.HasAnyWeapon())
         {
             _weapons.ResetWeapon();
         }

@@ -1,4 +1,5 @@
 using System;
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -9,6 +10,7 @@ public class Rebirth : MonoBehaviour
     [SerializeField] private int _baseReward = 10;
     [SerializeField] private Player _player;
     [SerializeField] private Button _rebirthButton;
+    [SerializeField] private TextMeshProUGUI _stageText;
 
     private PlayerStat _stat;
     private PlayerGoods _goods;
@@ -50,7 +52,11 @@ public class Rebirth : MonoBehaviour
         _stageManager.ResetToFirstStage();
     }
 
-    private void ActivateButton(int _) => _rebirthButton.interactable = _canRebirth;
+    private void ActivateButton(int _)
+    {
+        _rebirthButton.interactable = _canRebirth;
+        _stageText.gameObject.SetActive(!_canRebirth);
+    }
 
     private int GetRebirthReward(int stage)
     {
