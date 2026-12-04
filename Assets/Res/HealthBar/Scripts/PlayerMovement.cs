@@ -1,4 +1,3 @@
-using UnityEditor;
 using UnityEngine;
 
 namespace ThomasDev.HealthSystem
@@ -30,7 +29,8 @@ namespace ThomasDev.HealthSystem
             {
                 rb.linearVelocity += input * moveSpeed * Time.deltaTime;
                 isMoving = true;
-            } else if(isMoving)
+            }
+            else if (isMoving)
             {
                 rb.linearVelocity = new Vector2(0, rb.linearVelocity.y);
                 isMoving = false;

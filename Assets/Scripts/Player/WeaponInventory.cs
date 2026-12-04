@@ -20,14 +20,6 @@ public class WeaponInventory : MonoBehaviour
         _db.Build();
     }
 
-    private void Start()
-    {
-        if (_startingWeapon != null)
-        {
-            Set(0, _startingWeapon);
-        }
-    }
-
     public Weapon Get(int index) => _slots[index];
     public bool IsEquipSlot(int index) => index < EquipCount;
 
@@ -103,4 +95,6 @@ public class WeaponInventory : MonoBehaviour
         for (int i = 0; i < TotalCount; i++) Set(i, null);
         Set(0, _startingWeapon);
     }
+
+    public void SetSlot(int index, Weapon weapon) => Set(index, weapon);
 }

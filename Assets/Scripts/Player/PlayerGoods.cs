@@ -3,7 +3,6 @@ using UnityEngine;
 
 public class PlayerGoods : MonoBehaviour
 {
-    [SerializeField] private GoldChangeUIPool _pool;
     private PlayerStat _stat;
     private RebirthStat _rebirthStat;
     public int Gold { get; private set; }
@@ -47,9 +46,15 @@ public class PlayerGoods : MonoBehaviour
     public void AddGold(int amount)
     {
         Gold += amount;
-        _pool.ShowGoldChange(amount);
 
         UpdateGoldUI();
+        OnGoldChanged?.Invoke(Gold);
+    }
+
+    public void SetGold(int gold)
+    {
+        Gold = gold;
+        UIManager.Instance.UpdateGoldUI(Gold);
         OnGoldChanged?.Invoke(Gold);
     }
 
@@ -57,7 +62,6 @@ public class PlayerGoods : MonoBehaviour
     {
         if (Gold < amount) return false;
         Gold -= amount;
-        _pool.ShowGoldChange(-amount);
 
         OnGoldChanged?.Invoke(Gold);
         UpdateGoldUI();
@@ -67,15 +71,5 @@ public class PlayerGoods : MonoBehaviour
     public void UpdateGoldUI()
     {
         UIManager.Instance.UpdateGoldUI(Gold);
-    }
-
-    private void Update()
-    {
-        if (Input.GetKeyDown(KeyCode.Space))
-        {
-            Gold += 100000;
-            UpdateGoldUI();
-            OnGoldChanged?.Invoke(Gold);
-        }
     }
 }

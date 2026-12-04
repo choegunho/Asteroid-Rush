@@ -31,6 +31,13 @@ public class StageManager : MonoBehaviour
         UpdateUI();
     }
 
+    public void SetStage(int stage)
+    {
+        CurrentStage = stage;
+        OnStageStart?.Invoke(CurrentStage);
+        UpdateUI();
+    }
+
     public void NextStage()
     {
         OnStageEnd?.Invoke();

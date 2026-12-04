@@ -55,4 +55,14 @@ public class RebirthStat : MonoBehaviour
         UIManager.Instance.UpdateRebirthPoint(Points);
         return true;
     }
+
+    public void Load(int points, List<StatSave> levels)
+    {
+        Points = Points;
+        OnPointsChanged?.Invoke(Points);
+        foreach (var s in levels)
+        {
+            SetLevel(s.type, s.level);
+        }
+    }
 }

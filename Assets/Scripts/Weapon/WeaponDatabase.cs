@@ -18,6 +18,8 @@ public class WeaponDatabase : ScriptableObject
         }
     }
 
+    public Weapon Find(string name) => System.Array.Find(_weapons, w => w.name == name);
+
     public bool HasNext(Quality q) => _byQuality.ContainsKey(q + 1);
 
     public Weapon GetRandom(Quality quality)

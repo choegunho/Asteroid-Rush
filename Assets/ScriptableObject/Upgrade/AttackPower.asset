@@ -17,4 +17,4 @@ MonoBehaviour:
   baseValue: 0
   valuePerLevel: 1
   baseCost: 20
-  costGrowth: 1.08
+  costGrowth: 1.12

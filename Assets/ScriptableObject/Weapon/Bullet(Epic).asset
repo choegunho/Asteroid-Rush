@@ -16,7 +16,7 @@ MonoBehaviour:
   Quality: 2
   damage: 28
   attackSpeed: 1
-  color: {r: 0.627451, g: 0.3137255, b: 0.8627451, a: 0}
+  color: {r: 0.627451, g: 0.3137255, b: 0.8627451, a: 1}
   nextWeapon: {fileID: 11400000, guid: fb5608a3e432403419043f7a7afa352b, type: 2}
   icon: {fileID: 2208703988740019828, guid: 976c17976d2acd942ac132e55fe527e6, type: 3}
   projectileType: 0
