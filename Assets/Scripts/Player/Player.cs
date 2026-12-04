@@ -29,6 +29,8 @@ public class Player : MonoBehaviour
     private void ResetPosition()
     {
         transform.position = _startPos.position;
+        _moveTarget = null;
+        _attackTarget = null;
     }
 
     private void Update()

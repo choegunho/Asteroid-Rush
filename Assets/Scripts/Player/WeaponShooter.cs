@@ -7,6 +7,7 @@ public class WeaponShooter : MonoBehaviour
     private PlayerStat _stat;
     private Player _player;
     private Transform _target;
+    private RebirthStat _rebirthStat;
 
     private readonly float[] _timers = new float[WeaponInventory.EquipCount];
 
@@ -15,6 +16,7 @@ public class WeaponShooter : MonoBehaviour
         _inventory = GetComponent<WeaponInventory>();
         _stat = GetComponent<PlayerStat>();
         _player = GetComponent<Player>();
+        _rebirthStat = GetComponent<RebirthStat>();
     }
 
     private void Update()
@@ -31,13 +33,13 @@ public class WeaponShooter : MonoBehaviour
             if (!hasTarget) continue;
 
             Fire(weapon);
-            _timers[i] = 1f / Mathf.Max(weapon.attackSpeed * _stat.AttackSpeed, 0.1f);
+            _timers[i] = 1f / Mathf.Max(weapon.attackSpeed * _stat.AttackSpeed * _rebirthStat.GetMultiplier(StatType.AttackSpeed), 0.1f);
         }
     }
 
     public void Fire(Weapon weapon)
     {
-        float damage = weapon.damage + _stat.AttackPower;
+        float damage = (weapon.damage + _stat.AttackPower) * _rebirthStat.GetMultiplier(StatType.AttackPower); ;
         ProjectilePoolManager.Instance.Spawn(weapon.projectileType, _firePoint.position, GetDirection(), damage);
     }
 

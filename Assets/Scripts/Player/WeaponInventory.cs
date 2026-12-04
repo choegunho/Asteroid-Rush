@@ -97,4 +97,10 @@ public class WeaponInventory : MonoBehaviour
         OnSlotChanged?.Invoke(index);
         if (IsEquipSlot(index)) OnEquippedChanged?.Invoke();
     }
+
+    public void ResetWeapon()
+    {
+        for (int i = 0; i < TotalCount; i++) Set(i, null);
+        Set(0, _startingWeapon);
+    }
 }

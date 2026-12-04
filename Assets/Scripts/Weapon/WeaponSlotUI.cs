@@ -65,15 +65,6 @@ public class WeaponSlotUI : MonoBehaviour, IBeginDragHandler, IDragHandler, IEnd
         _qualityText.text = weapon.Quality.ToString();
     }
 
-    private void MoveDragIcon(PointerEventData e)
-    {
-        if (RectTransformUtility.ScreenPointToWorldPointInRectangle(
-                _dragIcon.rectTransform, e.position, e.pressEventCamera, out Vector3 worldPos))
-        {
-            _dragIcon.rectTransform.position = worldPos;
-        }
-    }
-
     public void OnDrop(PointerEventData e)
     {
         var from = e.pointerDrag != null ? e.pointerDrag.GetComponent<WeaponSlotUI>() : null;
@@ -99,8 +90,8 @@ public class WeaponSlotUI : MonoBehaviour, IBeginDragHandler, IDragHandler, IEnd
     public void OnDrag(PointerEventData e)
     {
         if (!_isDragging) return;
+
         _dragIcon.transform.position = e.position;
-        MoveDragIcon(e);
     }
     public void OnEndDrag(PointerEventData e)
     {

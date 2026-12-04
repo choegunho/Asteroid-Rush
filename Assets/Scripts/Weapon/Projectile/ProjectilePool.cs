@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Pool;
 
@@ -7,6 +8,7 @@ public class ProjectilePool : MonoBehaviour
     [SerializeField] private int _poolSize = 20;
     [SerializeField] private int _maxPoolSize = 50;
 
+    private readonly HashSet<Projectile> _activeProjectiles = new();
     private ObjectPool<Projectile> _pool;
 
     private void Awake()
@@ -63,12 +65,27 @@ public class ProjectilePool : MonoBehaviour
     {
         Projectile projectile = _pool.Get();
 
+        _activeProjectiles.Add(projectile);
+
         projectile.transform.position = position;
         projectile.Initialize(direction, this, damage);
     }
 
     public void Release(Projectile projectile)
     {
+        if (!_activeProjectiles.Remove(projectile)) return;
+
         _pool.Release(projectile);
+    }
+
+    public void ReturnAllToPool()
+    {
+        Projectile[] projectiles = new Projectile[_activeProjectiles.Count];
+        _activeProjectiles.CopyTo(projectiles);
+
+        foreach (Projectile projectile in projectiles)
+        {
+            Release(projectile);
+        }
     }
 }

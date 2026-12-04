@@ -151,10 +151,10 @@ TextureImporter:
       name: UI_0
       rect:
         serializedVersion: 2
-        x: 66
-        y: 769
-        width: 643
-        height: 207
+        x: 67
+        y: 770
+        width: 641
+        height: 205
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -173,10 +173,10 @@ TextureImporter:
       name: UI_1
       rect:
         serializedVersion: 2
-        x: 630
-        y: 971
-        width: 31
-        height: 15
+        x: 631
+        y: 972
+        width: 29
+        height: 13
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -195,10 +195,10 @@ TextureImporter:
       name: UI_2
       rect:
         serializedVersion: 2
-        x: 713
-        y: 767
-        width: 342
-        height: 170
+        x: 714
+        y: 768
+        width: 340
+        height: 168
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -217,10 +217,10 @@ TextureImporter:
       name: UI_3
       rect:
         serializedVersion: 2
-        x: 1112
-        y: 833
-        width: 107
-        height: 130
+        x: 1113
+        y: 834
+        width: 105
+        height: 128
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -239,10 +239,10 @@ TextureImporter:
       name: UI_4
       rect:
         serializedVersion: 2
-        x: 1229
-        y: 835
-        width: 72
-        height: 87
+        x: 1230
+        y: 836
+        width: 70
+        height: 85
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -261,10 +261,10 @@ TextureImporter:
       name: UI_5
       rect:
         serializedVersion: 2
-        x: 1310
-        y: 833
-        width: 163
-        height: 101
+        x: 1311
+        y: 834
+        width: 161
+        height: 99
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -283,10 +283,10 @@ TextureImporter:
       name: UI_6
       rect:
         serializedVersion: 2
-        x: 1476
-        y: 905
-        width: 29
-        height: 40
+        x: 1477
+        y: 906
+        width: 27
+        height: 38
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -305,10 +305,10 @@ TextureImporter:
       name: UI_7
       rect:
         serializedVersion: 2
-        x: 1120
-        y: 745
-        width: 340
-        height: 74
+        x: 1121
+        y: 746
+        width: 338
+        height: 72
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -327,10 +327,10 @@ TextureImporter:
       name: UI_8
       rect:
         serializedVersion: 2
-        x: 64
-        y: 281
-        width: 630
-        height: 461
+        x: 65
+        y: 282
+        width: 628
+        height: 459
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -349,10 +349,10 @@ TextureImporter:
       name: UI_9
       rect:
         serializedVersion: 2
-        x: 732
-        y: 267
-        width: 441
-        height: 440
+        x: 733
+        y: 268
+        width: 439
+        height: 438
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -371,10 +371,10 @@ TextureImporter:
       name: UI_10
       rect:
         serializedVersion: 2
-        x: 1262
-        y: 425
-        width: 243
-        height: 268
+        x: 1263
+        y: 426
+        width: 241
+        height: 264
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -393,10 +393,10 @@ TextureImporter:
       name: UI_11
       rect:
         serializedVersion: 2
-        x: 1270
-        y: 284
-        width: 199
-        height: 130
+        x: 1271
+        y: 285
+        width: 197
+        height: 128
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -417,8 +417,8 @@ TextureImporter:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 738
-        height: 258
+        width: 737
+        height: 257
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -437,10 +437,10 @@ TextureImporter:
       name: UI_13
       rect:
         serializedVersion: 2
-        x: 796
-        y: 41
-        width: 325
-        height: 201
+        x: 797
+        y: 42
+        width: 323
+        height: 199
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -459,10 +459,10 @@ TextureImporter:
       name: UI_14
       rect:
         serializedVersion: 2
-        x: 1129
-        y: 93
-        width: 350
-        height: 145
+        x: 1130
+        y: 94
+        width: 348
+        height: 143
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -481,10 +481,10 @@ TextureImporter:
       name: UI_15
       rect:
         serializedVersion: 2
-        x: 622
-        y: 54
-        width: 9
-        height: 12
+        x: 623
+        y: 55
+        width: 7
+        height: 10
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -503,10 +503,10 @@ TextureImporter:
       name: UI_16
       rect:
         serializedVersion: 2
-        x: 630
-        y: 49
-        width: 7
-        height: 17
+        x: 631
+        y: 50
+        width: 5
+        height: 15
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -521,11 +521,33 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: UI_17
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 94
+        width: 138
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efbaf7337bb95664e99721032144b693
+      internalID: 161110453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 8b30afcb5e862d94c946e6cd10cc23f9
     internalID: 0
     vertices: []
     indices: 
@@ -544,6 +566,7 @@ TextureImporter:
       UI_14: -343943630576144839
       UI_15: 7301787903208175943
       UI_16: 1652299931923453484
+      UI_17: 161110453
       UI_2: 1080825480604336155
       UI_3: -9136572144232859775
       UI_4: 8586885197115800619

@@ -24,6 +24,7 @@ public class ProjectilePoolManager : MonoBehaviour
     private Dictionary<ProjectileType, ProjectilePool> _poolDictionary;
 
     void OnEnable() => _stage.OnStageEnd += ReturnAllToPool;
+    void OnDisable() => _stage.OnStageEnd -= ReturnAllToPool;
 
     private void Awake()
     {
@@ -56,6 +57,9 @@ public class ProjectilePoolManager : MonoBehaviour
 
     public void ReturnAllToPool()
     {
-
+        foreach (var p in _pools)
+        {
+            p.pool.ReturnAllToPool();
+        }
     }
 }

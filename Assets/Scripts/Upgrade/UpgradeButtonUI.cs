@@ -44,7 +44,7 @@ public class UpgradeButtonUI : MonoBehaviour
         bool isMax = level >= data.maxLevel;
 
         _levelText.text = isMax ? "MAX" : $"Lv: {level}";
-        _costText.text = isMax ? "-" : $"${data.GetCost(level)}";
+        _costText.text = isMax ? "-" : $"{data.GetCost(level)}";
         _button.interactable = !isMax && _goods.Gold >= data.GetCost(level);
     }
 }

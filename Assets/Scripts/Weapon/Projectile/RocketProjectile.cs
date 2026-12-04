@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class RocketProjectile : Projectile
 {
-    private float _explodeRadius = 2f;
+    private float _explodeRadius = 1.5f;
     private Animator _animator;
     private bool _isExploding;
 

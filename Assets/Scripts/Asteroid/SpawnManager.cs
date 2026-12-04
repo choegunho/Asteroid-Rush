@@ -107,10 +107,4 @@ public class SpawnManager : MonoBehaviour
             Physics2D.SyncTransforms();
         }
     }
-
-    private void OnDrawGizmosSelected()
-    {
-        Gizmos.color = Color.yellow;
-        Gizmos.DrawWireSphere(transform.position, _spawnRadius);
-    }
 }

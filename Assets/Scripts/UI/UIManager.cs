@@ -9,11 +9,17 @@ public class UIManager : MonoBehaviour
 
     [SerializeField] private TextMeshProUGUI _goldText;
     [SerializeField] private TextMeshProUGUI _stageText;
+    [SerializeField] private TextMeshProUGUI _rebirthPointText;
     [SerializeField] private Upgrade _upgrade;
-    [SerializeField] private PlayerStat _stat;
-    [SerializeField] private PlayerGoods _goods;
+    [SerializeField] private RebirthUpgrade _rebirthUpgrade;
+    [SerializeField] private Player _player;
     [SerializeField] private UpgradeButtonUI[] _upgradeButtons;
+    [SerializeField] private RebirthUpgradeUI[] _rebirthButtons;
     [SerializeField] private GameObject _weaponInventory;
+
+    private PlayerStat _stat;
+    private PlayerGoods _goods;
+    private RebirthStat _rebirth;
 
     private void Awake()
     {
@@ -24,6 +30,10 @@ public class UIManager : MonoBehaviour
         }
 
         Instance = this;
+
+        _stat = _player.GetComponent<PlayerStat>();
+        _goods = _player.GetComponent<PlayerGoods>();
+        _rebirth = _player.GetComponent<RebirthStat>();
     }
 
     void Start()
@@ -31,6 +41,11 @@ public class UIManager : MonoBehaviour
         foreach (var button in _upgradeButtons)
         {
             button.Init(_upgrade, _stat, _goods);
+        }
+
+        foreach (var button in _rebirthButtons)
+        {
+            button.Init(_rebirthUpgrade, _rebirth);
         }
     }
 
@@ -44,8 +59,11 @@ public class UIManager : MonoBehaviour
         _stageText.text = $"Stage: {stage}";
     }
 
-    public void OnClickWeaponUI()
+    public void UpdateRebirthPoint(int point)
     {
-        _weaponInventory.SetActive(!_weaponInventory.activeSelf);
+        _rebirthPointText.text = $"{point}";
     }
+
+    public void OpenPanel(GameObject panel) => panel.SetActive(true);
+    public void ClosePanel(GameObject panel) => panel.SetActive(false);
 }

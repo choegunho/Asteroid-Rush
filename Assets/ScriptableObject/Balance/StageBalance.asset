@@ -16,4 +16,4 @@ MonoBehaviour:
   hpGrowth: 1.12
   baseCount: 30
   maxCount: 70
-  goldGrowth: 1.1
+  goldGrowth: 1.08

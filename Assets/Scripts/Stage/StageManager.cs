@@ -21,7 +21,7 @@ public class StageManager : MonoBehaviour
 
     IEnumerator NextStageRoutine()
     {
-        yield return new WaitForSeconds(1f);
+        yield return new WaitForSeconds(2f);
         NextStage();
     }
 
@@ -42,5 +42,14 @@ public class StageManager : MonoBehaviour
     private void UpdateUI()
     {
         UIManager.Instance.UpdateStageUI(CurrentStage);
+    }
+
+    public void ResetToFirstStage()
+    {
+        StopAllCoroutines();
+        OnStageEnd?.Invoke();
+        CurrentStage = 1;
+        OnStageStart?.Invoke(CurrentStage);
+        UpdateUI();
     }
 }

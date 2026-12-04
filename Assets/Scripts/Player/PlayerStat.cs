@@ -19,6 +19,12 @@ public class PlayerStat : MonoBehaviour
         OnStatChanged?.Invoke(type);
     }
 
+    public void ResetStat()
+    {
+        foreach (StatType type in Enum.GetValues(typeof(StatType)))
+            SetLevel(type, 0);
+    }
+
     public UpgradeData Find(StatType t) => Array.Find(upgrades, u => u.type == t);
 
     public float AttackPower => GetValue(StatType.AttackPower);
