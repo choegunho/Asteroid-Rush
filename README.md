@@ -83,7 +83,7 @@ Asteroid Rush는 우주 공간을 배경으로 소행성을 공격하고, 획득
 
 일정 스테이지에 진입하면 환생을 통해 영구 스탯을 강화 할 수 있습니다.
 
-### 6. 기술적 특징
+## 6. 기술적 특징
 
 ### ✅ ObjectPooling
 - 소행성 및 발사체를 ObjectPooling을 통해 생성 및 재사용하여 반복적인 Instantiate와 Destroy 호출을 줄이고, 런타임 성능 부담을 최소화했습니다.
@@ -98,7 +98,7 @@ Asteroid Rush는 우주 공간을 배경으로 소행성을 공격하고, 획득
 ### ✅ 싱글톤 패턴(Singleton Pattern)
 - GameManager 등의 전역 관리 객체에 싱글톤 패턴을 적용하여 여러 시스템에서 공통 기능에 접근할 수 있도록 구현했습니다.
 
-### 7. 사용 에셋 출처
+## 7. 사용 에셋 출처
 
 - Unity Asset Store(무료 에셋)
 - itch.io
