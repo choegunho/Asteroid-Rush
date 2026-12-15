@@ -14,6 +14,7 @@ Asteroid Rush는 우주 공간을 배경으로 소행성을 공격하고, 획득
 
 - Google Play: <https://play.google.com/store/apps/details?id=com.Chodun.CatGunner>
 - App Store: <https://apps.apple.com/kr/app/id6764201639>
+- 본 프로젝트는 Cat Gunner의 핵심 게임 플레이 및 성장 시스템을 참고하여 제작했습니다. 게임의 시스템과 콘텐츠는 Unity와 C#을 활용하여 직접 구현했습니다.
 
 ## 2. 개발 환경
 
