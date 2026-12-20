@@ -11397,6 +11397,7 @@ MonoBehaviour:
   _prefab: {fileID: 1836475231908704481, guid: 048eb33eda7891e4f9a8cf94b9dbeaab, type: 3}
   _poolSize: 70
   _maxPoolSize: 70
+  _stage: {fileID: 759106543}
 --- !u!4 &1951535969
 Transform:
   m_ObjectHideFlags: 0

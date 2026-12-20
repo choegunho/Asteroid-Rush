@@ -39,6 +39,10 @@ public class Asteroid : MonoBehaviour
         _currentHealth = maxHealth;
         _isActive = true;
         _collider.enabled = true;
+
+        _animator.Rebind();
+        _animator.Update(0f);
+
         _sprite.transform.rotation = Quaternion.Euler(0f, 0f, UnityEngine.Random.Range(0f, 360f));
         _healthBarUI.SetActive(true);
         _healthBarUI.GetComponent<RectTransform>().localScale = new Vector3(0f, 0f, 0f);

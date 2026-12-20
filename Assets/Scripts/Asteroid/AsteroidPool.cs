@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Pool;
 
@@ -6,8 +7,11 @@ public class AsteroidPool : MonoBehaviour
     [SerializeField] private Asteroid _prefab;
     [SerializeField] private int _poolSize = 50;
     [SerializeField] private int _maxPoolSize = 50;
+    [SerializeField] private StageManager _stage;
 
     private ObjectPool<Asteroid> _pool;
+
+    private readonly HashSet<Asteroid> _active = new();
 
     private void Awake()
     {
@@ -24,6 +28,9 @@ public class AsteroidPool : MonoBehaviour
         Prewarm();
     }
 
+    void OnEnable() => _stage.OnStageEnd += ReleaseAll;
+    void OnDisable() => _stage.OnStageEnd -= ReleaseAll;
+
     private Asteroid CreateAsteroid()
     {
         Asteroid asteroid = Instantiate(_prefab, transform);
@@ -39,6 +46,17 @@ public class AsteroidPool : MonoBehaviour
     private void ReleaseAsteroid(Asteroid asteroid)
     {
         asteroid.gameObject.SetActive(false);
+    }
+
+    public void Release(Asteroid asteroid)
+    {
+        if (!_active.Remove(asteroid)) return;
+        _pool.Release(asteroid);
+    }
+
+    public void ReleaseAll()
+    {
+        foreach (var a in new List<Asteroid>(_active)) Release(a);
     }
 
     private void DestroyAsteroid(Asteroid asteroid)
@@ -65,12 +83,9 @@ public class AsteroidPool : MonoBehaviour
     {
         Asteroid asteroid = _pool.Get();
 
+        _active.Add(asteroid);
+
         asteroid.transform.position = position;
         asteroid.Initialize(maxHealth, gold, this);
-    }
-
-    public void Release(Asteroid asteroid)
-    {
-        _pool.Release(asteroid);
     }
 }
