@@ -104,3 +104,11 @@ Asteroid Rush는 우주 공간을 배경으로 소행성을 공격하고, 획득
 - Unity Asset Store(무료 에셋)
 - itch.io
 - ChatGPT AI를 사용하여 Icon 및 이미지 생성
+
+## 8. 시연 영상
+
+https://youtu.be/i_6GLwH5jcg
+
+## 9. 기술서
+
+https://drive.google.com/file/d/1ErhBrReeaxaE8WXuUXdnkKSfICf0rqGa/view?usp=drive_link
