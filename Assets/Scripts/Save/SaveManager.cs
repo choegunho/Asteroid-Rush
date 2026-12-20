@@ -66,7 +66,7 @@ public class SaveManager : MonoBehaviour
             _weapons.SetSlot(i, string.IsNullOrEmpty(data.weapons[i]) ? null : _db.Find(data.weapons[i]));
         }
 
-        _stage.SetStage(data.stage);
+        _stage.LoadStage(data.stage);
         return true;
     }
 }

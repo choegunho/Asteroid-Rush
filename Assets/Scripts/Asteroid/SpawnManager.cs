@@ -4,8 +4,6 @@ using System;
 
 public class SpawnManager : MonoBehaviour
 {
-    public static SpawnManager Instance { get; private set; }
-
     [SerializeField] private float _spawnRadius = 10f;
     [SerializeField] private Transform _spawnCenter;
     [SerializeField] private LayerMask _asteroidLayer;
@@ -27,17 +25,6 @@ public class SpawnManager : MonoBehaviour
     {
         _stage.OnStageStart -= Spawn;
         Asteroid.OnAsteroidExplode -= HandleAsteroidExplode;
-    }
-
-    private void Awake()
-    {
-        if (Instance != null && Instance != this)
-        {
-            Destroy(gameObject);
-            return;
-        }
-
-        Instance = this;
     }
 
     public void HandleAsteroidExplode(int gold)

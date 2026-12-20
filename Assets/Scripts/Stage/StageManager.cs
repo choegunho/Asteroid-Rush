@@ -46,6 +46,11 @@ public class StageManager : MonoBehaviour
         UpdateUI();
     }
 
+    public void LoadStage(int stage)
+    {
+        CurrentStage = stage;
+    }
+
     private void UpdateUI()
     {
         UIManager.Instance.UpdateStageUI(CurrentStage);

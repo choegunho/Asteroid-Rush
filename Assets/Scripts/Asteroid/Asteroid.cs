@@ -46,6 +46,8 @@ public class Asteroid : MonoBehaviour
 
     public void GetDamage(float damage)
     {
+        if (!_isActive) return;
+
         _healthBarUI.GetComponent<RectTransform>().localScale = new Vector3(0.006f, 0.006f, 0.006f);
         _currentHealth -= damage;
         OnDamaged?.Invoke(_currentHealth, _maxHealth);
@@ -55,7 +57,7 @@ public class Asteroid : MonoBehaviour
             _isActive = false;
             _collider.enabled = false;
             _healthBarUI.SetActive(false);
-            OnAsteroidExplode.Invoke(Gold);
+            OnAsteroidExplode?.Invoke(Gold);
             ReturnToPool();
         }
     }
